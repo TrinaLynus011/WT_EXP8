@@ -1,0 +1,13 @@
+{
+  "name": "digital-marketing-campaign-tracker",
+  "version": "1.0.0",
+  "description": "Digital Marketing Campaign Tracker with React and Node.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "build": "cd frontend/frontend && npm install && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend/frontend && npm install"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
